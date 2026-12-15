@@ -10,7 +10,5 @@ public class Sumdigits {
         }
       System.err.println("sum of digit of"+ temp +"is"+ sum);
 
-
-
     }
 }
