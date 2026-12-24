@@ -1,5 +1,6 @@
+package LinkedList;
 
-    class Node {
+class Node {
     int data;
     Node next;
 
