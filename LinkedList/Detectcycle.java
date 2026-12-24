@@ -1,3 +1,4 @@
+package LinkedList;
 public class Detectcycle {
      static class Node {
         int data;

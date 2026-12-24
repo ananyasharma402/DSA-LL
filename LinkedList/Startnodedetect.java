@@ -1,3 +1,4 @@
+package LinkedList;
 public class Startnodedetect {
       static class Node {
         int data;

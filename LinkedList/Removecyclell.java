@@ -1,3 +1,4 @@
+package LinkedList;
 public class Removecyclell {
      static class Node {
         int data;

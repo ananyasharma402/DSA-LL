@@ -1,3 +1,4 @@
+package LinkedList;
 public class Removenode {
     public class RemoveNthNode {
 

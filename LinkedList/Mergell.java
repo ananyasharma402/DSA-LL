@@ -1,3 +1,4 @@
+package LinkedList;
 public class Mergell {
 
     // Node of linked list
