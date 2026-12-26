@@ -1,3 +1,4 @@
+package Hashing;
 
 public class Hashmapll {
 

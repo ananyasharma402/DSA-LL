@@ -1,3 +1,4 @@
+package Hashing;
 /* import java.util.*;
 public class Longestarraysum {
    int Longestsubarray(int nums[],int n ,int k) {
